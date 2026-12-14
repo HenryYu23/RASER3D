@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+data/
+outputs/
+*.pt
+*.pth
+!raser3d/text_embed/scannet_clip-ViT-B32_lseg_unified.pth
+!raser3d/text_embed/matterport_clip-ViT-L14_openseg.pth
+*.npy

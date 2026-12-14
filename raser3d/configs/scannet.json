@@ -1,0 +1,20 @@
+{
+  "teacher": "lseg",
+  "channels": 512,
+  "labels": "scannet_3d/{split}/{scene}.pth",
+  "ignore_label": -100,
+  "text_embed": "scannet_clip-ViT-B32_lseg_unified.pth",
+  "classes": [
+    "wall", "floor", "cabinet", "bed", "chair", "sofa", "table",
+    "door", "window", "bookshelf", "picture", "counter", "desk",
+    "curtain", "refrigerator", "showercurtain", "toilet", "sink",
+    "bathtub", "otherfurniture"
+  ],
+  "train": "scannet_3d/scannetv2_train.txt",
+  "val": "scannet_3d/scannetv2_val.txt",
+  "views": "scannet_multiview_lseg",
+  "mesh": "scannet_3d/{split}/{scene}_vh_clean_2.ply",
+  "keys": "scannet_sonata/{scene}/{scene}_sonata_backbone.npy",
+  "segments": "scannet_3d/{split}/{scene}_vh_clean_2.0.010000.segs.json",
+  "optional_val_views": []
+}

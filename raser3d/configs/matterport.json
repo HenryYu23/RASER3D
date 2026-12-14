@@ -1,0 +1,26 @@
+{
+  "teacher": "openseg",
+  "channels": 768,
+  "labels": "matterport_3d/{split}/{scene}.pth",
+  "ignore_label": 255,
+  "text_embed": "matterport_clip-ViT-L14_openseg.pth",
+  "classes": [
+    "wall", "floor", "cabinet", "bed", "chair", "sofa", "table",
+    "door", "window", "bookshelf", "picture", "counter", "desk",
+    "curtain", "refrigerator", "shower curtain", "toilet", "sink",
+    "bathtub", "other", "ceiling"
+  ],
+  "train": "matterport_train_full.txt",
+  "val": "matterport_val.txt",
+  "views": "matterport_multiview_openseg",
+  "mesh": "matterport_region_segmentations/v1/scans/{house}/region_segmentations/region{region}.ply",
+  "keys": "matterport_sonata/{split}/{scene}_sonata_backbone.npy",
+  "segments": "matterport_region_segmentations/v1/scans/{house}/region_segmentations/region{region}.vsegs.json",
+  "optional_val_views": [
+    "8194nk5LbLH_region7", "X7HyMhZNoso_region10", "X7HyMhZNoso_region12",
+    "X7HyMhZNoso_region27", "X7HyMhZNoso_region28", "X7HyMhZNoso_region29",
+    "Z6MFQCViBuw_region11", "Z6MFQCViBuw_region19", "Z6MFQCViBuw_region21",
+    "x8F5xyUWy9e_region0", "x8F5xyUWy9e_region7", "x8F5xyUWy9e_region10",
+    "x8F5xyUWy9e_region11", "zsNo4HB9uLZ_region14"
+  ]
+}
